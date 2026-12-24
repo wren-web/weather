@@ -2,16 +2,16 @@
  "location": "广东省东莞市凤岗镇",
  "lat": 22.75675,
  "lon": 114.14879,
- "updated_at": "2026-12-24 07:55",
+ "updated_at": "2026-12-25 07:56",
  "tz": "Asia/Shanghai",
  "source": "Open-Meteo",
  "days": [
-  {"date":"2026-12-24","weekday":"周四","code":3,"text":"阴","tmax":23.1,"tmin":15.6},
-  {"date":"2026-12-25","weekday":"周五","code":53,"text":"小雨","tmax":17.6,"tmin":10.6},
-  {"date":"2026-12-26","weekday":"周六","code":3,"text":"阴","tmax":14.2,"tmin":6.9},
-  {"date":"2026-12-27","weekday":"周日","code":0,"text":"晴","tmax":14.0,"tmin":4.4},
-  {"date":"2026-12-28","weekday":"周一","code":3,"text":"阴","tmax":17.3,"tmin":4.9},
-  {"date":"2026-12-29","weekday":"周二","code":51,"text":"小雨","tmax":19.0,"tmin":12.5},
-  {"date":"2026-12-30","weekday":"周三","code":51,"text":"小雨","tmax":21.8,"tmin":15.5}
+  {"date":"2026-12-25","weekday":"周五","code":53,"text":"小雨","tmax":18.8,"tmin":10.4},
+  {"date":"2026-12-26","weekday":"周六","code":3,"text":"阴","tmax":13.9,"tmin":6.8},
+  {"date":"2026-12-27","weekday":"周日","code":0,"text":"晴","tmax":14.1,"tmin":4.1},
+  {"date":"2026-12-28","weekday":"周一","code":3,"text":"阴","tmax":17.5,"tmin":5.1},
+  {"date":"2026-12-29","weekday":"周二","code":51,"text":"小雨","tmax":16.9,"tmin":12.2},
+  {"date":"2026-12-30","weekday":"周三","code":51,"text":"小雨","tmax":23.4,"tmin":14.9},
+  {"date":"2026-12-31","weekday":"周四","code":3,"text":"阴","tmax":25.2,"tmin":15.4}
  ]
 }
